@@ -1,0 +1,29 @@
+body {
+margin: 0;
+padding: 0;
+}
+
+header {
+background: red;
+height: 120px;
+}
+
+main {
+background: rgb(153, 145, 145);
+height: 350px;
+width: 70%;
+float: left;
+}
+
+aside {
+background: #00c000;
+height: 350px;
+width: 30%;
+float: right;
+}
+
+footer {
+clear: both;
+background: peru;
+height: 120px;
+}
